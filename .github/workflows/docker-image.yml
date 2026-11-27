@@ -1,5 +1,4 @@
 name: Docker Fullstack
-
 on:
   push:
     branches:
